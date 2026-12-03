@@ -1,9 +1,5 @@
 # StyleTS
 
-**Student:** SAM LING (BCS24020017)  
-**Course:** CSS3344 Mobile Application Development — Lab 04  
-**Intended repository:** https://github.com/NathanClyde1/style_ts
-
 StyleTS is a local-first Android wardrobe app built with Flutter. Users register locally, choose a fashion aesthetic, take JPEG outfit photos, store them as SQLite BLOBs, browse a responsive masonry wardrobe, zoom into photos, delete outfits, and persist a Light/Dark theme preference using FlutterSecureStorage/Android Keystore.
 
 ## Requirements
